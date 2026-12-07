@@ -84,3 +84,217 @@ Once you have completed both deliverables above, you will need to submit the lin
 - [Introduction to JSON Workshop slide deck](https://instructorc.github.io/site/slides/presentation/api.html)
 - [JSON Schema Examples Tutorial](https://www.mongodb.com/basics/json-schema-examples)
 
+```json
+[
+  {
+    "artistID": 1,
+    "artist_name": "Marvin Gaye",
+    "album": [
+      {
+        "albumID": 1,
+        "album_name": "What's Going On",
+        "album_release_year": 1971,
+        "album_genre": "soul"
+        }
+      ]
+    },
+    {
+      "artistID": 2,
+      "artist_name": "The Beach Boys",
+      "album": [
+        {
+          "albumID": 2
+          "album_name": "Pet Sounds",
+          "album_release_year": 1966,
+          "album_genre": "pop"
+          }
+        ]
+      },
+      {
+        "artistID": 3,
+        "album_name": "Joni Mitchell",
+        "album": [
+          {
+            "albumID": 3,
+            "album_name": "Blue",
+            "album_release_year": 1971,
+            "album_genre": "folk"
+          }
+        ]
+      },
+      {
+        "artistID": 4,
+        "artist_name": "Stevie Wonder",
+        "album": [
+          {
+            "albumID": 4,
+            "album_name": "Songs in the Key of Life",
+            "album_release_year": 1976,
+            "album_genre": "funk"
+          }
+        ]
+      },
+      {
+        "artistID": 5,
+        "artist_name": "The Beatles",
+        "album": [
+          {
+            "albumID': 5,
+            "album_name": "Abbey Road",
+            "album_release_year": 1969,
+            "album_genre": "rock"
+          },
+          {
+            "albumID": 11,
+            "album_name": "Revolver",
+            "album_release_year": 1966,
+            "album_genre": "rock"
+          }
+        ]
+      },
+      {
+        "artistID": 6,
+        "artist_name": "Nirvana",
+        "album": [
+          {
+            "albumID": 6,
+            "album_name": "Nevermind",
+            "album_release_year": 1991,
+            "album_genre": "rock"
+          }
+        ]
+      },
+      {
+        "artistID": 7,
+        "artist_name": "Fleetwood Mac",
+        "album": [
+          {
+            "albumID": 7,
+            "album_name": "Rumours",
+            "album_release_year": 1977,
+            "album_genre": "rock"
+          }
+        ]
+      },
+      {
+        "artistID": 8,
+        "artist_name": "Prince and the Revolution",
+        "album": [
+          {
+            "albumID": 8,
+            "album_name": "Purple Rain",
+            "album_release_year": 1984,
+            "album_genre": "funk"
+          }
+        ]
+      },
+      {
+        "artistID": 9,
+        "artist_name": "Bob Dylan",
+        "album": [
+          {
+            "albumID": 10,
+            "album_name": "Blood on the Tracks",
+            "album_release_year": 1975,
+            "album_genre": "rock"
+          }
+        ]
+      },
+      {
+        "artistID": 11,
+        "artist_name": "Michael Jackson",
+        "album": [
+          {
+            "albumID": 12,
+            "album_name": "Thriller",
+            "album_release_year": 1982,
+            "album_genre": "pop"
+          }
+        ]
+      },
+      {
+        "artistID": 12,
+        "artist_name": "Aretha Franklin",
+        "album": [
+          {
+            "albumID": 13,
+            "album_name": "I Never Loved a Man the Way I Love You",
+            "album_release_year": 1967,
+            "album_genre": "soul"
+          }
+        ]
+      },
+      {
+        "artistID:" 13,
+        "artist_name": "The Rolling Stones",
+        "album": [
+          {
+            "albumID": 14,
+            "album_name": "Exile on Main Street",
+            "album_release_year": 1972,
+            "album_genre": "rock"
+          }
+        ]
+      },
+      {
+        "artistID": 14,
+        "artist_name": "Public Enemy",
+        "album": [
+          {
+            "albumID": 15
+            "album_name": "It Takes a Nation of Millions to Hold US Back",
+            "album_release_year": 1988,
+            "album_genre": "rap",
+          }
+        ]
+      },
+      {
+        "artistID": 15,
+        "artist_name": "The Clash",
+        "album": [
+          {
+            "albumID": 16,
+            "album_name": "London Calling",
+            "album_release_year": 1979,
+            "album_genre": "rock",
+          }
+        ]
+      },
+      {
+        "artistID": 16,
+        "artist_name": "Kanye West",
+        "album": [
+          {
+            "albumID": 17,
+            "album_name": "My Beautiful Dark Twisted Fantasy",
+            "album_release_year": 2010,
+            "album_genre": "rap"
+          }
+        ]
+      },
+      {
+        "artistID": 17,
+        "artist_name": "Kendrick Lamar",
+        "album": [
+          {
+            "albumID": 19,
+            "album_name": "To Pimp a Butterfly",
+            "album_release_year": 2015,
+            "album_genre": "rap"
+          }
+        ]
+      }
+    ]
+    ```
+
+## Deliverable 2
+Reflect on the differences between relational and non-relational database schemas. Consider the advantages and disadvantages of using a document-based database like MongoDB for the given data and document your reflections within this repository README.md file. 
+  1. Reflections include 2 or more paragraphs
+  2. Thoughtful considerations given to analysis of relational and non-relational database schemas. 
+
+Relational and non-relational databases store and present information differently. Relational databases use tables, primary keys, foreign keys, and constraints to maintain consistent relationships, while non-relational databases have a more flexible structure which makes it easier to add new fields without redesigning the entire table. However, each type of database has its own advantages and disadvantages, and one may be preferable over the other depending on how the information needs to be stored, accessed, and presented.
+For example, a relational schema, like Lab 3, requires more planning up front. Changing table structures can affect existing relationships, and retrieving information that's spread across multiple tables may require more elaborate SQL queries. But, this type of database also helps avoid storing the same facts repeatedly via normalization and can be especially useful when the user needs to combine data across several related tables.
+On the other hand, non-relational databases allow for embedding which makes retrieving related data faster because the application may need fewer database operations. But, when documents become large, embedding can become a problem. Duplicating information across different documents can make updates harder. I believe MongoDB uses references and transactions to address this issue, but this also introduces additional design decisions. 
+
+
+
