@@ -293,7 +293,9 @@ Reflect on the differences between relational and non-relational database schema
   2. Thoughtful considerations given to analysis of relational and non-relational database schemas. 
 
 Relational and non-relational databases store and present information differently. Relational databases use tables, primary keys, foreign keys, and constraints to maintain consistent relationships, while non-relational databases have a more flexible structure which makes it easier to add new fields without redesigning the entire table. However, each type of database has its own advantages and disadvantages, and one may be preferable over the other depending on how the information needs to be stored, accessed, and presented.
+
 For example, a relational schema, like Lab 3, requires more planning up front. Changing table structures can affect existing relationships, and retrieving information that's spread across multiple tables may require more elaborate SQL queries. But, this type of database also helps avoid storing the same facts repeatedly via normalization and can be especially useful when the user needs to combine data across several related tables.
+
 On the other hand, non-relational databases allow for embedding which makes retrieving related data faster because the application may need fewer database operations. But, when documents become large, embedding can become a problem. Duplicating information across different documents can make updates harder. I believe MongoDB uses references and transactions to address this issue, but this also introduces additional design decisions. 
 
 
